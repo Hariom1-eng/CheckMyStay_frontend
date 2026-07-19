@@ -1,0 +1,6 @@
+{
+  "name": "Unified Microservice Admin",
+  "description": "Secure administration console targeting user, hotel, and rating Spring Boot microservices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
